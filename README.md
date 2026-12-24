@@ -1,5 +1,7 @@
 # beatnow · 别闹
 
+**源码公开，非商业用途免费。** 自 v0.2.1 起，未经另行授权，不得将本项目用于商业目的。[查看许可全文](LICENSE)
+
 一款安卓短信提醒工具。普通短信照常接收，符合你设置的号码和内容的短信会触发持续响铃和振动。希望你只在试响时听见它。
 
 **[下载安卓安装包 beatnow.apk](https://github.com/jhq-neo/beatnow-sms/releases/latest/download/beatnow.apk)**　·　[手机网页](https://jhq-neo.github.io/beatnow-sms/)　·　[版本说明与校验值](https://github.com/jhq-neo/beatnow-sms/releases/latest)
@@ -48,4 +50,8 @@ sh gradlew :sms-monitor:assembleDebug
 
 GitHub Releases 发布的 APK 使用独立发行密钥签名。签名证书 SHA-256 为 `0a5398e1bf664663c093b6fe886c712f6f1c016bdcc39a6ff675ffe5cd732d71`。如已安装同包名的调试版，请先保存自定义规则。调试版和正式版签名不同，不能直接覆盖安装。
 
-项目原创代码采用 [MIT 许可](LICENSE)。线框图标的相关声明见 [Lucide 与 Feather 许可](sms-monitor/src/main/assets/ICON-LICENSE.txt)。Gradle Wrapper 使用 [Apache License 2.0](gradle/wrapper/LICENSE-2.0.txt)。
+自 v0.2.1 起，本项目的原创代码、应用和网站素材采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。你可以按许可条款为非商业目的使用、研究、修改和分享。将本项目用于商业产品或服务须另获授权。分发时请附上许可全文或[官方许可链接](https://polyformproject.org/licenses/noncommercial/1.0.0)，并保留以下声明。
+
+Required Notice: Copyright (c) 2026 jhq-neo
+
+本次变更不追溯至已按 [MIT 许可发布的 v0.2.0](https://github.com/jhq-neo/beatnow-sms/blob/v0.2.0/LICENSE)。第三方组件仍遵循各自的条款，见 [Lucide 与 Feather 许可](sms-monitor/src/main/assets/ICON-LICENSE.txt) 和 [Gradle Wrapper 的 Apache License 2.0](gradle/wrapper/LICENSE-2.0.txt)。
