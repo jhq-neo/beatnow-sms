@@ -54,4 +54,4 @@ GitHub Releases 发布的 APK 使用独立发行密钥签名。签名证书 SHA-
 
 Required Notice: Copyright (c) 2026 jhq-neo
 
-本次变更不追溯至已按 [MIT 许可发布的 v0.2.0](https://github.com/jhq-neo/beatnow-sms/blob/v0.2.0/LICENSE)。第三方组件仍遵循各自的条款，见 [Lucide 与 Feather 许可](sms-monitor/src/main/assets/ICON-LICENSE.txt) 和 [Gradle Wrapper 的 Apache License 2.0](gradle/wrapper/LICENSE-2.0.txt)。
+v0.2.0 已下架。此前按 MIT 许可获得的副本仍适用原许可。第三方组件仍遵循各自的条款，见 [Lucide 与 Feather 许可](sms-monitor/src/main/assets/ICON-LICENSE.txt) 和 [Gradle Wrapper 的 Apache License 2.0](gradle/wrapper/LICENSE-2.0.txt)。
