@@ -1,0 +1,16 @@
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.apk
+*.aab
+*.idsig
+keystore.properties
+.env*
+.idea/
+*.iml
+tools/local-config.ps1

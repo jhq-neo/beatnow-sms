@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <permission android:name="com.jhq.smsmonitor.permission.READ_ALARM_STATUS" android:protectionLevel="signature" />
+    <application android:label="beatnow" android:theme="@style/AppTheme"
+        android:icon="@drawable/ic_app" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules"
+        android:supportsRtl="true" android:directBootAware="true">
+        <activity android:name=".ParkingActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ParkingSettingsActivity" android:exported="false" />
+        <!-- Q-10: components that must work before the first unlock after boot declare directBootAware
+             themselves (the application-level attribute does not apply to components of a non-system app).
+             They only use device-protected storage (Store.prefs) and APK resources. -->
+        <activity android:name=".AlarmActivity" android:exported="false" android:directBootAware="true"
+            android:excludeFromRecents="true" android:launchMode="singleTask" />
+        <receiver android:name=".SmsReceiver" android:exported="true" android:directBootAware="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter><action android:name="android.provider.Telephony.SMS_RECEIVED" /></intent-filter>
+        </receiver>
+        <receiver android:name=".BootReceiver" android:exported="true" android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".StopReceiver" android:exported="false" android:directBootAware="true" />
+        <service android:name=".AlarmService" android:exported="false" android:directBootAware="true"
+            android:stopWithTask="false" android:foregroundServiceType="mediaPlayback" />
+        <provider android:name=".AlarmStatusProvider" android:authorities="com.jhq.smsmonitor.status" android:permission="com.jhq.smsmonitor.permission.READ_ALARM_STATUS" android:directBootAware="true" android:exported="true" />
+    </application>
+</manifest>

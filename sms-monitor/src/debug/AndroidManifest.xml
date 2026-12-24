@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug replay is limited to shell/system callers. Absent from release builds. -->
+        <receiver android:name=".DebugSmsReceiver" android:exported="true" android:permission="android.permission.DUMP" />
+    </application>
+</manifest>

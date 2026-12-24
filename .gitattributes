@@ -1,0 +1,9 @@
+# PowerShell scripts: CRLF on checkout regardless of core.autocrlf.
+# Keep *.ps1 ASCII-only (UTF-8 without BOM is then identical); Windows PowerShell 5.1
+# reads BOM-less scripts with the system ANSI code page, so non-ASCII text breaks parsing.
+*.ps1 text eol=crlf
+
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.jar binary
+*.wav binary

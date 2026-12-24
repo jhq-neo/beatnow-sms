@@ -1,0 +1,38 @@
+<resources>
+    <!-- Paper journal palette (PRD section 13; exact values from docs/ui-design/source). -->
+    <color name="background">#F6F1E7</color>
+    <color name="surface">#FFFDF8</color>
+    <color name="line">#E4DCCB</color>
+    <color name="text">#2B2A27</color>
+    <color name="muted">#6B6457</color>
+    <color name="accent">#2B4C7E</color>
+    <color name="on_accent">#FFFDF8</color>
+    <color name="tint">#E6ECF5</color>
+    <color name="line_strong">#CFC5B2</color>
+    <!-- Off switch uses the design's control border colour (T-035 H2). -->
+    <color name="switch_off">#CFC5B2</color>
+    <color name="switch_thumb">#FFFDF8</color>
+    <!-- Press feedback: warm ink at 13%; card shadow: design rgba(42,38,30) (alpha set by the system). -->
+    <color name="ripple">#222B2A27</color>
+    <color name="shadow">#2A261E</color>
+    <!-- Alarm and error colors are defined here only, never in values-night,
+         so they do not follow the theme (PRD section 13, D-025).
+         danger / on_danger 6.40:1; danger on danger_soft 5.41:1 (design's red pill and icon tile). -->
+    <color name="danger">#B42332</color>
+    <color name="on_danger">#FFFDF8</color>
+    <color name="danger_soft">#FCEBED</color>
+    <color name="danger_deep">#8E1A27</color>
+    <color name="on_danger_overlay">#29FFFFFF</color>
+    <!-- Shared with beatnow batch 6 (T-035). Light values from docs/ui-design. -->
+    <color name="accent_deep">#1E3760</color>
+    <color name="warn_text">#6B4A00</color>
+    <color name="warn_soft">#FFF6E5</color>
+    <color name="warn_bar">#B7791F</color>
+    <color name="faint">#A39A8A</color>
+    <color name="line_soft">#ECE4D4</color>
+    <color name="line_mid">#D6CDBB</color>
+    <color name="ring_track">#9DB1D1</color>
+    <color name="accent_shadow">#402B4C7E</color>
+    <color name="shadow_soft">#1F2A261E</color>
+    <color name="scrim">#702A261E</color>
+</resources>
