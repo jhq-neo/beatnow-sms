@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f2">
+<title>beatnow 别闹 · 安卓挪车短信提醒</title>
+<meta name="description" content="把挪车短信变成闹钟。免费开源，支持自定义规则、持续响铃和 10 分钟参考倒计时。短信只在本机匹配。">
+<meta property="og:title" content="beatnow 别闹 · 挪车短信，别再错过。">
+<meta property="og:description" content="安卓免费开源短信提醒。支持自定义规则，短信仅在手机本地匹配。">
+<meta property="og:url" content="https://jhq-neo.github.io/beatnow-sms/">
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="./mark.svg" width="36" height="36" alt="">beatnow <span>别闹</span></a>
+  <a class="source" href="https://github.com/jhq-neo/beatnow-sms">GitHub 源码 <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</header>
+<main>
+ <section class="hero">
+  <div class="copy">
+   <div class="eyebrow"><i></i>免费开源 · 安卓短信提醒</div>
+   <h1>挪车短信，<br><em>别再错过<svg aria-hidden="true" viewBox="0 0 296 17" preserveAspectRatio="none"><path d="M4 13Q119-3 290 9" fill="none" stroke="#fac453" stroke-width="8" stroke-linecap="round"/></svg></em>。</h1>
+   <p>把重要短信变成闹钟。匹配到指定号码和内容就持续响铃，停铃后还能看 10 分钟参考倒计时。</p>
+   <div class="actions">
+    <a id="download" class="download" href="https://github.com/jhq-neo/beatnow-sms/releases/latest/download/beatnow.apk"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>下载安卓版</a>
+    <button type="button" id="scan" aria-label="手机扫码下载" title="手机扫码下载"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h3v3h-3zm7 0v3m0 4h-4m-3 0h.1"/></svg></button>
+   </div>
+   <div class="meta">Android 8.0 及以上 <b>·</b> APK <b>·</b> <a href="https://github.com/jhq-neo/beatnow-sms/releases/latest">v0.2.0</a></div>
+   <div id="browser" hidden>如果没有开始下载，请在右上角菜单选择「在浏览器中打开」，或前往<a href="https://github.com/jhq-neo/beatnow-sms/releases/latest">发布页</a>选择 beatnow.apk。</div>
+  </div>
+  <img class="scene" src="./night.svg" alt="月光下停着一辆小绿车，车顶弹出响铃提醒" width="600" height="484">
+ </section>
+ <section class="tips" aria-label="使用帮助">
+  <details>
+   <summary>如何安装和开启提醒？</summary>
+   <ol>
+    <li>用安卓手机浏览器下载 <strong>beatnow.apk</strong>，确认来源后打开文件，按系统提示安装。微信等应用内若无法下载，请用右上角菜单在浏览器中打开。</li>
+    <li>打开「监控新短信」，允许接收短信和发送通知。对照自己收到过的短信，核对「12123 挪车提醒」的号码和关键词。</li>
+    <li>点右上角设置，在「铃声与振动」中点「完整试响」。音量可能较大，请先把手机放远。部分机型需要额外允许后台自启动，可在「运行检查」中查看。</li>
+   </ol>
+   <p>目前仅支持能接收短信的安卓手机。试响可检查音量和振动，建议再用自定义规则做一次锁屏收信测试。</p>
+  </details>
+  <details>
+   <summary>为什么需要短信权限？</summary>
+   <p>beatnow 在手机上检查新短信，发件号码和内容同时匹配才会触发提醒。应用不读取历史收件箱，未申请联网权限，不上传短信。最近一条匹配的短信可在首页删除。</p>
+   <p>你也可以添加自己的提醒规则，例如在值班时只让带有「服务中断」的短信响铃。<a href="https://github.com/jhq-neo/beatnow-sms#readme">查看规则示例</a></p>
+  </details>
+  <details>
+   <summary>倒计时从什么时候开始？</summary>
+   <p>从你的手机收到短信时开始。短信可能延迟，系统设置也可能影响提醒。倒计时仅供参考，请及时按当地通知处理。beatnow 是独立开发的提醒工具，不代办免罚申报。</p>
+  </details>
+ </section>
+</main>
+<footer><span>希望你只在试响时听见它。</span><a href="https://github.com/jhq-neo/beatnow-sms/issues">问题反馈 ↗</a></footer>
+<dialog aria-labelledby="title">
+ <button id="close" type="button" aria-label="关闭">×</button>
+ <h2 id="title">用手机扫码下载</h2>
+ <img src="./beatnow-qr.png" alt="beatnow 下载页二维码" width="215" height="215">
+ <p>在安卓手机浏览器中打开此页</p>
+</dialog>
+<script>
+ const modal=document.querySelector('dialog');
+ document.querySelector('#scan').onclick=()=>modal.showModal();
+ document.querySelector('#close').onclick=()=>modal.close();
+ modal.addEventListener('click',event=>{if(event.target===modal)modal.close()});
+ const tip=document.querySelector('#browser');
+ if(/MicroMessenger|QQ\/|Weibo|Aweme|BytedanceWebview|XiaoHongShu/i.test(navigator.userAgent))tip.hidden=false;
+ document.querySelector('#download').addEventListener('click',()=>{setTimeout(()=>tip.hidden=false,1200)});
+</script>
+</body>
+</html>
