@@ -73,3 +73,5 @@ dialog button{border:none;position:absolute;right:8px;top:8px;font-size:25px;hei
 }
 @media(max-width:350px){.brand span{display:none}h1{font-size:8vw}}
 @media(pointer:fine) and (min-width:600px){#scan{display:flex}}
+.fallback{margin-top:6px;color:var(--green);font-size:14px}
+.fallback a{display:inline-block;padding:4px 0;text-decoration:underline;text-underline-offset:4px}
