@@ -4,7 +4,7 @@
 
 一款安卓短信提醒工具。普通短信照常接收，符合你设置的号码和内容的短信会触发持续响铃和振动。希望你只在试响时听见它。
 
-**[下载安卓安装包 beatnow.apk](https://github.com/jhq-neo/beatnow-sms/releases/latest/download/beatnow.apk)**　·　[手机网页](https://jhq-neo.github.io/beatnow-sms/)　·　[版本说明与校验值](https://github.com/jhq-neo/beatnow-sms/releases/latest)
+**[下载安卓安装包 beatnow.apk](https://jhq-neo.github.io/beatnow-sms/beatnow.apk)**　·　[GitHub 备用下载](https://github.com/jhq-neo/beatnow-sms/releases/latest/download/beatnow.apk)　·　[手机网页](https://jhq-neo.github.io/beatnow-sms/)　·　[版本说明与校验值](https://github.com/jhq-neo/beatnow-sms/releases/latest)
 
 <img src="docs/beatnow-qr.png" alt="扫码打开 beatnow 下载页" width="150">
 
